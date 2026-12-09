@@ -1,0 +1,6 @@
+matflow.tests.test\_first\_run\_demo.test\_matflow\_discovers\_and\_copies\_demo\_bundle
+========================================================================================
+
+.. currentmodule:: matflow.tests.test_first_run_demo
+
+.. autofunction:: test_matflow_discovers_and_copies_demo_bundle

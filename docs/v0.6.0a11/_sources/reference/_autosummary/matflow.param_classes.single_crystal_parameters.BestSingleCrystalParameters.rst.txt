@@ -1,0 +1,39 @@
+matflow.param_classes.single_crystal_parameters.BestSingleCrystalParameters
+===========================================================================
+
+.. currentmodule:: matflow.param_classes.single_crystal_parameters
+
+.. autoclass:: BestSingleCrystalParameters
+   :members:
+   :show-inheritance:
+   :undoc-members:
+   :inherited-members:   
+
+   
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+      :nosignatures:
+   
+      ~BestSingleCrystalParameters.as_base
+      ~BestSingleCrystalParameters.dump_element_group_to_HDF5_group
+      ~BestSingleCrystalParameters.dump_to_HDF5_group
+      ~BestSingleCrystalParameters.prepare_JSON_dump
+      ~BestSingleCrystalParameters.save_from_HDF5_group
+      ~BestSingleCrystalParameters.save_from_JSON
+      ~BestSingleCrystalParameters.to_dict
+   
+   
+
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+   
+      ~BestSingleCrystalParameters.base
+      ~BestSingleCrystalParameters.perturbations
+      ~BestSingleCrystalParameters.phases
+   
+   
