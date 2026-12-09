@@ -1,0 +1,6 @@
+matflow.tests.test\_first\_run\_demo.test\_elasticity\_demo\_recovers\_modulus
+==============================================================================
+
+.. currentmodule:: matflow.tests.test_first_run_demo
+
+.. autofunction:: test_elasticity_demo_recovers_modulus
